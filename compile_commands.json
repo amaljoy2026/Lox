@@ -1,0 +1,97 @@
+[
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Scanner.hpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Scanner.hpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Scanner.hpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Token.hpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Token.hpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Token.hpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\main.cpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\main.cpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\main.cpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Expr.cpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Expr.cpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Expr.cpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\ErrorReport.cpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\ErrorReport.cpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\ErrorReport.cpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Lox.cpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Lox.cpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Lox.cpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Parser.hpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Parser.hpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Parser.hpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\ErrorReport.hpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\ErrorReport.hpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\ErrorReport.hpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Expr.hpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Expr.hpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Expr.hpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Lox.hpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Lox.hpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Lox.hpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Parser.cpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Parser.cpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Parser.cpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Interpreter.cpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Interpreter.cpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Interpreter.cpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Interpreter.hpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Interpreter.hpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Interpreter.hpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\LoxObj.hpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\LoxObj.hpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\LoxObj.hpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Scanner.cpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Scanner.cpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Scanner.cpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Token.cpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Token.cpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Token.cpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Stmt.hpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Stmt.hpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Stmt.hpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\LoxObj.cpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\LoxObj.cpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\LoxObj.cpp"
+  },
+  {
+    "command": "C:/mingw64/bin/g++.exe -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Stmt.cpp -o C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Stmt.cpp.o -target x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++ -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\x86_64-w64-mingw32 -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include\\c++\\backward -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include -IC:\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\16.1.0\\include-fixed -IC:\\mingw64\\x86_64-w64-mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall",
+    "directory": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox",
+    "file": "C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Stmt.cpp"
+  }
+]

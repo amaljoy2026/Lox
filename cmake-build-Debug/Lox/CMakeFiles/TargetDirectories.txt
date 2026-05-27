@@ -1,0 +1,3 @@
+C:/Users/amalj/OneDrive/Desktop/Lox/cmake-build-Debug/Lox/CMakeFiles/Lox.dir
+C:/Users/amalj/OneDrive/Desktop/Lox/cmake-build-Debug/Lox/CMakeFiles/edit_cache.dir
+C:/Users/amalj/OneDrive/Desktop/Lox/cmake-build-Debug/Lox/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,62 @@
+[
+{
+  "directory": "C:/Users/amalj/OneDrive/Desktop/Lox/cmake-build-Debug/Lox",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Lox.dir/includes_CXX.rsp   -gdwarf-2 -O0 -Wall  -gdwarf-2 -O0 -Wall -o CMakeFiles\\Lox.dir\\Stmt.cpp.obj -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Stmt.cpp",
+  "file": "C:/Users/amalj/OneDrive/Desktop/Lox/Lox/Stmt.cpp",
+  "output": "CMakeFiles/Lox.dir/Stmt.cpp.obj"
+},
+{
+  "directory": "C:/Users/amalj/OneDrive/Desktop/Lox/cmake-build-Debug/Lox",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Lox.dir/includes_CXX.rsp   -gdwarf-2 -O0 -Wall  -gdwarf-2 -O0 -Wall -o CMakeFiles\\Lox.dir\\Scanner.cpp.obj -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Scanner.cpp",
+  "file": "C:/Users/amalj/OneDrive/Desktop/Lox/Lox/Scanner.cpp",
+  "output": "CMakeFiles/Lox.dir/Scanner.cpp.obj"
+},
+{
+  "directory": "C:/Users/amalj/OneDrive/Desktop/Lox/cmake-build-Debug/Lox",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Lox.dir/includes_CXX.rsp   -gdwarf-2 -O0 -Wall  -gdwarf-2 -O0 -Wall -o CMakeFiles\\Lox.dir\\Token.cpp.obj -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Token.cpp",
+  "file": "C:/Users/amalj/OneDrive/Desktop/Lox/Lox/Token.cpp",
+  "output": "CMakeFiles/Lox.dir/Token.cpp.obj"
+},
+{
+  "directory": "C:/Users/amalj/OneDrive/Desktop/Lox/cmake-build-Debug/Lox",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Lox.dir/includes_CXX.rsp   -gdwarf-2 -O0 -Wall  -gdwarf-2 -O0 -Wall -o CMakeFiles\\Lox.dir\\main.cpp.obj -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\main.cpp",
+  "file": "C:/Users/amalj/OneDrive/Desktop/Lox/Lox/main.cpp",
+  "output": "CMakeFiles/Lox.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/amalj/OneDrive/Desktop/Lox/cmake-build-Debug/Lox",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Lox.dir/includes_CXX.rsp   -gdwarf-2 -O0 -Wall  -gdwarf-2 -O0 -Wall -o CMakeFiles\\Lox.dir\\Parser.cpp.obj -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Parser.cpp",
+  "file": "C:/Users/amalj/OneDrive/Desktop/Lox/Lox/Parser.cpp",
+  "output": "CMakeFiles/Lox.dir/Parser.cpp.obj"
+},
+{
+  "directory": "C:/Users/amalj/OneDrive/Desktop/Lox/cmake-build-Debug/Lox",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Lox.dir/includes_CXX.rsp   -gdwarf-2 -O0 -Wall  -gdwarf-2 -O0 -Wall -o CMakeFiles\\Lox.dir\\Expr.cpp.obj -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Expr.cpp",
+  "file": "C:/Users/amalj/OneDrive/Desktop/Lox/Lox/Expr.cpp",
+  "output": "CMakeFiles/Lox.dir/Expr.cpp.obj"
+},
+{
+  "directory": "C:/Users/amalj/OneDrive/Desktop/Lox/cmake-build-Debug/Lox",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Lox.dir/includes_CXX.rsp   -gdwarf-2 -O0 -Wall  -gdwarf-2 -O0 -Wall -o CMakeFiles\\Lox.dir\\ErrorReport.cpp.obj -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\ErrorReport.cpp",
+  "file": "C:/Users/amalj/OneDrive/Desktop/Lox/Lox/ErrorReport.cpp",
+  "output": "CMakeFiles/Lox.dir/ErrorReport.cpp.obj"
+},
+{
+  "directory": "C:/Users/amalj/OneDrive/Desktop/Lox/cmake-build-Debug/Lox",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Lox.dir/includes_CXX.rsp   -gdwarf-2 -O0 -Wall  -gdwarf-2 -O0 -Wall -o CMakeFiles\\Lox.dir\\Lox.cpp.obj -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Lox.cpp",
+  "file": "C:/Users/amalj/OneDrive/Desktop/Lox/Lox/Lox.cpp",
+  "output": "CMakeFiles/Lox.dir/Lox.cpp.obj"
+},
+{
+  "directory": "C:/Users/amalj/OneDrive/Desktop/Lox/cmake-build-Debug/Lox",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Lox.dir/includes_CXX.rsp   -gdwarf-2 -O0 -Wall  -gdwarf-2 -O0 -Wall -o CMakeFiles\\Lox.dir\\Interpreter.cpp.obj -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\Interpreter.cpp",
+  "file": "C:/Users/amalj/OneDrive/Desktop/Lox/Lox/Interpreter.cpp",
+  "output": "CMakeFiles/Lox.dir/Interpreter.cpp.obj"
+},
+{
+  "directory": "C:/Users/amalj/OneDrive/Desktop/Lox/cmake-build-Debug/Lox",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Lox.dir/includes_CXX.rsp   -gdwarf-2 -O0 -Wall  -gdwarf-2 -O0 -Wall -o CMakeFiles\\Lox.dir\\LoxObj.cpp.obj -c C:\\Users\\amalj\\OneDrive\\Desktop\\Lox\\Lox\\LoxObj.cpp",
+  "file": "C:/Users/amalj/OneDrive/Desktop/Lox/Lox/LoxObj.cpp",
+  "output": "CMakeFiles/Lox.dir/LoxObj.cpp.obj"
+}
+]
